@@ -22,7 +22,7 @@ public class PruebaPagosGrupo {
         
         Persona p1 = new Persona("Pablo", 43.98);
         Persona p2 = new Persona("Nicolay", 50.78);
-        Persona p3 = new Persona("David", 19.55);
+        Persona p3 = new Persona("David", 20.55);
         
         CalculadoraGastos calculadora = new CalculadoraGastos();
         //calculadora es una clase con procesos para gregar personas
