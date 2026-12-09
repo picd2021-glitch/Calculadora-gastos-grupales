@@ -52,7 +52,6 @@ public class CalculadoraGastos {
         } else {
             System.out.printf("%s está a mano (no debe ni recibe).\n",
                     persona.getNombre());
-            //falta cambiar a 2 decimales con printf
         }
     }
 }
